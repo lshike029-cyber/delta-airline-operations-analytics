@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local raw data and database artifacts
+data/raw/
+data/full/
+*.bak
+*.mdf
+*.ldf
+*.zip
+
+# Local credentials and environment files
+.env
+.env.*
+*.secret
+
+# Office temporary files
+~$*.docx
+
+# Generated visual QA previews
+tmp/
+
+# Editor files
+.idea/
+.vscode/
